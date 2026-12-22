@@ -5,4 +5,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Saludar desde Actions
-        run: ecccho "La automatización funciona" 
+        run: echo "La automatización funciona" 
